@@ -1,4 +1,4 @@
-jay Punia
+Ajay Punia
 
 Clinical Data Coordinator at Hackensack Meridian Health | MS in Data Science, Montclair State University
 
